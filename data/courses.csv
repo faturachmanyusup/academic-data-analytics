@@ -1,0 +1,51 @@
+id,course_code,name,credits,department_id,created_at
+1,CS101,Introduction to Programming,3,1,2020-03-01 09:00:00
+2,CS201,Data Structures,3,1,2020-03-01 09:00:00
+3,CS301,Software Architecture,3,1,2020-03-01 09:00:00
+4,CS110,Computer Organization,3,2,2020-03-01 09:00:00
+5,CS210,Operating Systems,4,2,2020-03-01 09:00:00
+6,ME101,Engineering Drawing,3,3,2020-03-01 09:00:00
+7,ME201,Thermodynamics,4,3,2020-03-01 09:00:00
+8,EE101,Basic Electrical Circuits,3,4,2020-03-01 09:00:00
+9,EE201,Digital Electronics,3,4,2020-03-01 09:00:00
+10,BUS101,Principles of Management,3,5,2020-03-01 09:00:00
+11,BUS201,Organizational Behavior,3,5,2020-03-01 09:00:00
+12,ACC101,Financial Accounting,3,6,2020-03-01 09:00:00
+13,ACC201,Management Accounting,3,6,2020-03-01 09:00:00
+14,LAW101,Introduction to Law,3,7,2020-03-01 09:00:00
+15,LAW201,Civil Law,3,7,2020-03-01 09:00:00
+16,SOC101,Sociology Basics,3,8,2020-03-01 09:00:00
+17,SOC201,Social Research Methods,3,8,2020-03-01 09:00:00
+18,EDU101,Foundations of Education,3,9,2020-03-01 09:00:00
+19,EDU201,Curriculum Development,3,9,2020-03-01 09:00:00
+20,EDT101,Educational Media,3,10,2020-03-01 09:00:00
+21,EDT201,E-Learning Systems,3,10,2020-03-01 09:00:00
+22,LIT101,Introduction to Literature,3,11,2020-03-01 09:00:00
+23,LIT201,Modern Literature,3,11,2020-03-01 09:00:00
+24,HIS101,World History,3,12,2020-03-01 09:00:00
+25,HIS201,Cultural Studies,3,12,2020-03-01 09:00:00
+26,MED101,Human Anatomy,4,13,2020-03-01 09:00:00
+27,MED201,Pathophysiology,4,13,2020-03-01 09:00:00
+28,BIO101,Medical Biology,3,14,2020-03-01 09:00:00
+29,BIO201,Biomedical Instrumentation,3,14,2020-03-01 09:00:00
+30,PH101,Introduction to Public Health,3,15,2020-03-01 09:00:00
+31,PH201,Epidemiology,3,15,2020-03-01 09:00:00
+32,HPM101,Health Policy Analysis,3,16,2020-03-01 09:00:00
+33,HPM201,Healthcare Management,3,16,2020-03-01 09:00:00
+34,MATH101,Calculus I,4,17,2020-03-01 09:00:00
+35,MATH201,Linear Algebra,3,17,2020-03-01 09:00:00
+36,SCI101,General Physics,4,18,2020-03-01 09:00:00
+37,SCI201,General Chemistry,4,18,2020-03-01 09:00:00
+38,AGR101,Introduction to Agriculture,3,19,2020-03-01 09:00:00
+39,AGR201,Soil Science,3,19,2020-03-01 09:00:00
+40,AGT101,Agricultural Technology Basics,3,20,2020-03-01 09:00:00
+41,AGT201,Smart Farming Systems,3,20,2020-03-01 09:00:00
+42,CS401,Web Application Development,3,1,2020-03-01 09:00:00
+43,EE301,Microprocessors,3,4,2020-03-01 09:00:00
+44,BUS301,Strategic Management,3,5,2020-03-01 09:00:00
+45,LAW301,International Law,3,7,2020-03-01 09:00:00
+46,EDU301,Assessment and Evaluation,3,9,2020-03-01 09:00:00
+47,MED301,Clinical Practice,4,13,2020-03-01 09:00:00
+48,PH301,Global Health Issues,3,15,2020-03-01 09:00:00
+49,MATH301,Probability and Statistics,3,17,2020-03-01 09:00:00
+50,AGR301,Sustainable Agriculture,3,19,2020-03-01 09:00:00

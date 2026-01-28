@@ -1,0 +1,21 @@
+id,faculty_id,name,created_at
+1,1,Department of Software Engineering,2020-02-01 09:00:00
+2,1,Department of Computer Systems,2020-02-01 09:00:00
+3,2,Department of Mechanical Engineering,2020-02-01 09:00:00
+4,2,Department of Electrical Engineering,2020-02-01 09:00:00
+5,3,Department of Management,2020-02-01 09:00:00
+6,3,Department of Accounting,2020-02-01 09:00:00
+7,4,Department of Law,2020-02-01 09:00:00
+8,4,Department of Social Sciences,2020-02-01 09:00:00
+9,5,Department of Primary Education,2020-02-01 09:00:00
+10,5,Department of Educational Technology,2020-02-01 09:00:00
+11,6,Department of Literature,2020-02-01 09:00:00
+12,6,Department of History and Culture,2020-02-01 09:00:00
+13,7,Department of Clinical Medicine,2020-02-01 09:00:00
+14,7,Department of Biomedical Sciences,2020-02-01 09:00:00
+15,8,Department of Public Health Sciences,2020-02-01 09:00:00
+16,8,Department of Health Policy,2020-02-01 09:00:00
+17,9,Department of Mathematics,2020-02-01 09:00:00
+18,9,Department of Physics and Chemistry,2020-02-01 09:00:00
+19,10,Department of Agronomy,2020-02-01 09:00:00
+20,10,Department of Agricultural Technology,2020-02-01 09:00:00
